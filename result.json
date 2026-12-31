@@ -1,0 +1,66 @@
+[
+    {
+        "id": "S-001",
+        "status": "ready_for_review",
+        "record": {
+            "company": "Alpenquell Robotics AG",
+            "website": "alpenquell-robotics.example",
+            "country": "CH",
+            "founded": "2024",
+            "stage": "pilot",
+            "contact_email": "lena@alpenquell-robotics.example",
+            "summary": "Small robots that check drinking-water pipes from the inside."
+        },
+        "issues": [],
+        "duplicate": null,
+        "left_out": [
+            "badge_interest"
+        ]
+    },
+    {
+        "id": "S-002",
+        "status": "needs_information",
+        "record": {
+            "company": "Mosaik Learning GmbH",
+            "website": "mosaik-learning.example",
+            "country": "CH",
+            "founded": "2025",
+            "stage": null,
+            "contact_email": "hello@mosaik-learning.example",
+            "summary": "Short reading exercises for adults who learn German. We have three paying schools."
+        },
+        "issues": [
+            {
+                "field": "stage",
+                "problem": "missing",
+                "ask": "Which development stage are you at? idea, prototype, pilot, first sales, scaling."
+            }
+        ],
+        "duplicate": null,
+        "left_out": []
+    },
+    {
+        "id": "S-003",
+        "status": "possible_duplicate",
+        "record": {
+            "company": "ALPENQUELL ROBOTICS",
+            "website": "alpenquell-robotics.example",
+            "country": "CH",
+            "founded": "2024",
+            "stage": "first_sales",
+            "contact_email": "office@alpenquell-robotics.example",
+            "summary": "Small robots that check drinking-water pipes from the inside."
+        },
+        "issues": [],
+        "duplicate": {
+            "of": "S-001",
+            "because": "same website",
+            "differs_in": [
+                "company",
+                "stage",
+                "contact_email"
+            ]
+        },
+        "left_out": []
+    }
+]

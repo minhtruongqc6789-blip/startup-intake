@@ -1,0 +1,33 @@
+[
+  {
+    "id": "S-001",
+    "company": "Alpenquell Robotics AG",
+    "website": "https://www.alpenquell-robotics.example/",
+    "country": "CH",
+    "founded": "2024",
+    "stage": "Pilot",
+    "contact_email": "Lena@alpenquell-robotics.example",
+    "summary": "Small robots that check drinking-water pipes from the inside.",
+    "badge_interest": "Premium"
+  },
+  {
+    "id": "S-002",
+    "company": "Mosaik Learning GmbH",
+    "website": "mosaik-learning.example",
+    "country": "ch",
+    "founded": "2025",
+    "stage": "",
+    "contact_email": "hello@mosaik-learning.example",
+    "summary": "Short reading exercises for adults who learn German. We have three paying schools."
+  },
+  {
+    "id": "S-003",
+    "company": "ALPENQUELL  ROBOTICS",
+    "website": "http://alpenquell-robotics.example/en/home",
+    "country": "CH",
+    "founded": "2024",
+    "stage": "first sales",
+    "contact_email": "office@alpenquell-robotics.example",
+    "summary": "Small robots that check drinking-water pipes from the inside."
+  }
+]
